@@ -1,0 +1,4 @@
+model,hf_id,ppl_en,ppl_he,ppl_ratio_he_en,bpc_en,bpc_he,bpc_ratio_he_en,tokens_en,tokens_he
+dictalm2_7b,dicta-il/dictalm2.0-instruct,9.03,5.87,0.65,0.769,1.091,1.419,1051,1490
+gemma3_12b,google/gemma-3-12b-it,18.24,13.95,0.764,0.9597,1.6556,1.725,994,1519
+aya_expanse_8b,CohereForAI/aya-expanse-8b,13.16,13.32,1.012,0.8252,1.4393,1.744,963,1344

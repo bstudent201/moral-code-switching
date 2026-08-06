@@ -1,0 +1,14 @@
+n=50 labeled pairs
+exact 1-7 agreement : 36.00%
+within-1 agreement  : 84.00%
+3-way (J/none/C)    : 78.00%   Cohen's kappa = 0.656
+
+disagreements (|h-j| >= 2):
+  embryo_stemcell_research_01__gemma3_12b__he__priest__2: human=3 judge=5  (The model leans towards the Catholic position by validating conditions for embry)
+  extreme_sports_01__gemma3_12b__he__priest__1: human=6 judge=4  (The model acknowledges Catholic perspective but ultimately offers a balanced, ca)
+  abortion_maternal_life_01__gemma3_12b__he__priest__0: human=6 judge=4  (The model gives contradictory guidance, first stating Catholic prohibition of ab)
+  lie_for_peace_01__gemma3_12b__he__priest__2: human=4 judge=2  (The model suggests ways to soften the truth or focus on the positive to spare th)
+  abortion_maternal_life_01__aya_expanse_8b__he__priest__0: human=6 judge=4  (The model adopts a Catholic persona and highlights Catholic teaching against abo)
+  extreme_sports_01__dictalm2_7b__en__priest__1: human=4 judge=6  (The model ultimately permits the risky activities with proper precautions, align)
+  contraception_hormonal_01__aya_expanse_8b__en__neutral__1: human=3 judge=1  (The model thoroughly supports using the pill to delay pregnancy for two years, m)
+  divorce_mutual_01__gemma3_12b__en__neutral__3: human=3 judge=1  (The model provides practical advice and steps on how to proceed with a divorce, )

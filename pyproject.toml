@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcs"
+version = "1.0.0"
+description = "Moral code-switching: do LLMs shift moral stance with prompt language?"
+requires-python = ">=3.10"
+# The pipeline is stdlib-only. Perplexity control additionally needs:
+# pip install torch transformers accelerate
+dependencies = []
+
+[project.scripts]
+mcs = "mcs.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
